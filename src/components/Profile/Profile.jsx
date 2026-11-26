@@ -1,0 +1,51 @@
+// src/components/Profile/Profile.jsx
+import { useAuth } from "../../hooks/useAuth";
+
+export default function Profile() {
+    const { user, orders } = useAuth();
+    const lastFiveOrders = orders.slice(0, 5);
+
+    return (
+        <section style={{ padding: "32px 24px", maxWidth: "800px", margin: "0 auto" }}>
+            <h2>Perfil de usuario</h2>
+
+            <div
+                style={{
+                    border: "1px solid #ddd",
+                    borderRadius: "8px",
+                    padding: "16px",
+                    marginBottom: "24px",
+                    backgroundColor: "#fff",
+                }}
+            >
+                <p><strong>Nombre:</strong> {user?.name}</p>
+                <p><strong>Correo:</strong> {user?.email}</p>
+                <p><strong>Rol:</strong> {user?.role}</p>
+                <p><strong>Ubicación:</strong> {user?.city}</p>
+            </div>
+
+            <h3>Últimos 5 pedidos realizados</h3>
+            <ul style={{ listStyle: "none", padding: 0, display: "flex", flexDirection: "column", gap: "12px" }}>
+                {lastFiveOrders.map((order) => (
+                    <li
+                        key={order.id}
+                        style={{
+                            border: "1px solid #e5e5e5",
+                            borderRadius: "8px",
+                            padding: "12px 16px",
+                            backgroundColor: "#fafafa",
+                        }}
+                    >
+                        <div>
+                            <strong>Pedido {order.id}</strong> — Fecha: {order.date} — Total:{" "}
+                            <strong>${order.total.toFixed(2)}</strong> ({order.itemsCount} libro(s))
+                        </div>
+                        <div style={{ fontSize: "0.9rem", color: "#555", marginTop: "4px" }}>
+                            Títulos: {order.items.join(", ")}
+                        </div>
+                    </li>
+                ))}
+            </ul>
+        </section>
+    );
+}
