@@ -15,7 +15,7 @@ export default function Home() {
                     style={{
                         padding: "10px 18px",
                         backgroundColor: "#222",
-                        color: "#fff",
+                        color: "black",
                         textDecoration: "none",
                         borderRadius: "6px",
                     }}
