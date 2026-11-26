@@ -16,7 +16,7 @@ export default function MainContent() {
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
                     aria-label="Buscar por título"
-                    style={{ width: "100%", maxWidth: "420px", padding: "10px" }}
+                    style={{ width: "100%", maxWidth: "420px", padding: "10px",color: "black" }}
                 />
                 <p style={{ fontSize: "0.85rem", color: "#666", marginTop: "6px" }}>
                     Mostrando {filteredBooks.length} resultados (filtro activo por título).
