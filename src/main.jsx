@@ -8,7 +8,6 @@ import { AuthProvider } from "./context/auth/AuthContext";
 import { StoreProvider } from "./context/global/StoreContext";
 import App from "./App.jsx";
 import "./style.css";
-import { ThemeProvider } from "./context/theme/ThemeContext.jsx";
 
 function RootShell() {
     const { colors } = useTheme();
