@@ -26,14 +26,14 @@ export default function Login() {
 
     return (
         <section style={{ padding: "40px 24px", maxWidth: "420px", margin: "0 auto" }}>
-            <h2>Iniciar sesión</h2>
+            <h2>{t.login}</h2>
             <p style={{ fontSize: "0.9rem", color: "#555" }}>
-                Acceso simulado para usuarios existentes de Relatos de Papel.
+                {t.simulatedAccess}
             </p>
 
             <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 <div>
-                    <label htmlFor="email">Correo electrónico</label>
+                    <label htmlFor="email">{t.email}</label>
                     <input
                         id="email"
                         type="email"
@@ -44,7 +44,7 @@ export default function Login() {
                 </div>
 
                 <div>
-                    <label htmlFor="password">Contraseña</label>
+                    <label htmlFor="password">{t.password}</label>
                     <input
                         id="password"
                         type="password"
