@@ -1,44 +1,47 @@
-// src/components/Home/Home.jsx
 import { Link } from "react-router-dom";
+import { useAuth } from "../../hooks/useAuth";
 import { useLanguage } from "../../context/language/LanguageContext";
 
-
 export default function Home() {
+    const { isAuthenticated } = useAuth();
     const { t } = useLanguage();
 
     return (
-        <section style={{ padding: "48px 24px", maxWidth: "800px", margin: "0 auto" }}>
-            <h1>{t.homeWelcome}</h1>
-            <p>
-                Explora nuestro catálogo de 500 títulos entre ficción contemporánea,
-                realismo mágico, ensayo, misterio urbano y ciencia ficción.
+        <main style={{ maxWidth: "800px", margin: "48px auto", padding: "0 24px", textAlign: "center" }}>
+            <h1 style={{ fontSize: "2.2rem", marginBottom: "16px" }}>{t.homeTitle}</h1>
+            <p style={{ fontSize: "1.1rem", color: "#555", marginBottom: "32px" }}>
+                {t.homeSubtitle}
             </p>
-            <div style={{ display: "flex", gap: "12px", marginTop: "24px" }}>
+            <div style={{ display: "flex", gap: "16px", justifyContent: "center" }}>
                 <Link
                     to="/libros"
                     style={{
-                        padding: "10px 18px",
+                        padding: "12px 24px",
                         backgroundColor: "#222",
-                        color: "black",
+                        color: "#fff",
                         textDecoration: "none",
                         borderRadius: "6px",
+                        fontWeight: "600",
                     }}
                 >
-                    Explorar libros
+                    {t.homeExplore}
                 </Link>
-                <Link
-                    to="/login"
-                    style={{
-                        padding: "10px 18px",
-                        border: "1px solid #222",
-                        color: "#black",
-                        textDecoration: "none",
-                        borderRadius: "6px",
-                    }}
-                >
-                    Iniciar sesión
-                </Link>
+                {!isAuthenticated && (
+                    <Link
+                        to="/login"
+                        style={{
+                            padding: "12px 24px",
+                            border: "1px solid #222",
+                            color: "#222",
+                            textDecoration: "none",
+                            borderRadius: "6px",
+                            fontWeight: "600",
+                        }}
+                    >
+                        {t.navLogin}
+                    </Link>
+                )}
             </div>
-        </section>
+        </main>
     );
 }
