@@ -1,21 +1,23 @@
 // src/components/MainContent/MainContent.jsx
 import { Link } from "react-router-dom";
 import { useBooks } from "../../hooks/useBooks";
+import { useLanguage } from "../../context/language/LanguageContext";
 import CartDrawer from "../CartDrawer/CartDrawer";
 
 export default function MainContent() {
     const { filteredBooks, searchTerm, setSearchTerm } = useBooks();
+    const { t } = useLanguage();
 
     return (
         <main style={{ padding: "24px", maxWidth: "1280px", margin: "0 auto" }}>
             <div style={{ marginBottom: "20px" }}>
-                <h2>Catálogo de Libros</h2>
+                <h2>{t.bookCatalog}</h2>
                 <input
                     type="search"
-                    placeholder="Buscar libro por título..."
+                    placeholder={t.searchPlaceholder}
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
-                    aria-label="Buscar por título"
+                    aria-label={t.searchLabel}  
                     style={{
                         width: "100%",
                         maxWidth: "420px",
