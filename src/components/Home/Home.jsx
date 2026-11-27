@@ -1,10 +1,14 @@
 // src/components/Home/Home.jsx
 import { Link } from "react-router-dom";
+import { useLanguage } from "../../context/language/LanguageContext";
+
 
 export default function Home() {
+    const { t } = useLanguage();
+
     return (
         <section style={{ padding: "48px 24px", maxWidth: "800px", margin: "0 auto" }}>
-            <h1>Bienvenido a Relatos de Papel</h1>
+            <h1>{t.homeWelcome}</h1>
             <p>
                 Explora nuestro catálogo de 500 títulos entre ficción contemporánea,
                 realismo mágico, ensayo, misterio urbano y ciencia ficción.
