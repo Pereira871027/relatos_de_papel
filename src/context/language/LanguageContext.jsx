@@ -3,6 +3,7 @@ import { createContext, useContext, useState, useEffect } from "react";
 const translations = {
     es: {
         brand: "Relatos de Papel",
+        order: "Pedido",
         navHome: "Inicio",
         navCatalog: "Catálogo",
         navCheckout: "Checkout",
@@ -93,7 +94,10 @@ const translations = {
         simulatedAccess: "Simulated access for existing users of Paper Stories.",
         loginSubmit: "Go to profile",   
         profileTitle: "User Profile",
-        
+        order: "Order", 
+        date: "Date",
+        titles: "Titles",
+        bookCount: "book(s)",
         recentOrders: "Last 5 orders placed",
         checkoutTitle: "Checkout",
         confirmPayment: "Confirm payment",
