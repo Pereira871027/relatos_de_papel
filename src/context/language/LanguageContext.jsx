@@ -39,6 +39,8 @@ const translations = {
         profileTitle: "Perfil de usuario",
         recentOrders: "Últimos 5 pedidos realizados",
         checkoutTitle: "Finalizar compra",
+        checkoutDescription: "Revisa el resumen de tus libros antes de confirmar el pago:",
+        checkoutTotal: "Total a pagar",
         confirmPayment: "Confirmar pago",
         paymentSuccess: (total) =>
             `Pago confirmado por $${total}. Tu pedido ha sido registrado.`,
@@ -79,6 +81,7 @@ const translations = {
         emailLabel: "Email address",
         passwordLabel: "Password",
         password: "Password",
+        checkoutDescription: "Review your book summary before confirming payment:",
         simulatedAccess: "Simulated access for existing users of Paper Stories.",
         loginSubmit: "Go to profile",   
         profileTitle: "User Profile",
