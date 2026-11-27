@@ -3,6 +3,9 @@ import { createContext, useContext, useState, useEffect } from "react";
 const translations = {
     es: {
         brand: "Relatos de Papel",
+        lightmode: "Modo claro",
+        darkmode: "Modo oscuro",
+        themeSwitchLabel: "Cambiar tema",
         order: "Pedido",
         navHome: "Inicio",
         navCatalog: "Catálogo",
@@ -57,6 +60,9 @@ const translations = {
         brand: "Relatos de Papel",
         navHome: "Home",
         navCatalog: "Catalog",
+        darkmode: "Dark mode",
+        lightmode: "Light mode",
+        themeSwitchLabel: "Switch theme",
         navCheckout: "Checkout",
         navLogin: "Sign in",
         navProfile: "Profile",
