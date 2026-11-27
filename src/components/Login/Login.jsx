@@ -27,8 +27,8 @@ export default function Login() {
     return (
         <section style={{ padding: "40px 24px", maxWidth: "420px", margin: "0 auto" }}>
             <h2>{t.login}</h2>
-            <p style={{ fontSize: "0.9rem", color: "#555" }}>
-                Simulated access for existing users of Paper Stories.
+            <p style={{ fontSize: "0.9rem", color: "white" }}>
+                {t.simulatedAccess}
             </p>
 
             <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
