@@ -10,11 +10,13 @@ import "./style.css";
 createRoot(document.getElementById("root")).render(
     <StrictMode>
         <BrowserRouter>
-            <AuthProvider>
-                <StoreProvider>
-                    <App />
-                </StoreProvider>
-            </AuthProvider>
+            <LanguageProvider>
+                <AuthProvider>
+                    <StoreProvider>
+                        <App />
+                    </StoreProvider>
+                </AuthProvider>
+            </LanguageProvider>
         </BrowserRouter>
     </StrictMode>
 );
