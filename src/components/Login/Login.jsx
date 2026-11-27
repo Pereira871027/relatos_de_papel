@@ -56,8 +56,8 @@ export default function Login() {
 
                 {error && <p style={{ color: "crimson", margin: 0 }}>{error}</p>}
 
-                <button type="submit" style={{ padding: "10px", cursor: "pointer" }}>
-                    Entrar al perfil
+                <button type="submit" style={{ padding: "10px", cursor: "pointer" }}>       
+                    {t.loginsubmit}
                 </button>
             </form>
         </section>
