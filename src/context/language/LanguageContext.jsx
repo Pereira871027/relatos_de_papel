@@ -3,7 +3,7 @@ import { createContext, useContext, useState, useEffect } from "react";
 const translations = {
     es: {
         brand: "Relatos de Papel",
-        ightMode: "Modo claro",
+        lightMode: "Modo claro",
         darkMode: "Modo oscuro",
         themeSwitchLabel: "Cambiar tema",
         order: "Pedido",
