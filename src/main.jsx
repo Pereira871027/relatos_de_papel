@@ -2,7 +2,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
-import { ThemeProvider} from "./context/theme/ThemeContext.jsx";
+import { ThemeProvider, useTheme} from "./context/theme/ThemeContext.jsx";
 import { LanguageProvider } from "./context/language/LanguageContext.jsx";
 import { AuthProvider } from "./context/auth/AuthContext";
 import { StoreProvider } from "./context/global/StoreContext";
