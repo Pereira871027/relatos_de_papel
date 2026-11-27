@@ -3,8 +3,8 @@ import { createContext, useContext, useState, useEffect } from "react";
 const translations = {
     es: {
         brand: "Relatos de Papel",
-        lightmode: "Modo claro",
-        darkmode: "Modo oscuro",
+        ightMode: "Modo claro",
+        darkMode: "Modo oscuro",
         themeSwitchLabel: "Cambiar tema",
         order: "Pedido",
         navHome: "Inicio",
@@ -60,8 +60,8 @@ const translations = {
         brand: "Relatos de Papel",
         navHome: "Home",
         navCatalog: "Catalog",
-        darkmode: "Dark mode",
-        lightmode: "Light mode",
+        darkMode: "Dark mode",
+        lightMode: "Light mode",
         themeSwitchLabel: "Switch theme",
         navCheckout: "Checkout",
         navLogin: "Sign in",
