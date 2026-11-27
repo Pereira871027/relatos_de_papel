@@ -1,11 +1,13 @@
 // src/components/ProductDetail/ProductDetail.jsx
 import { Link, useParams } from "react-router-dom";
 import { useBooks } from "../../hooks/useBooks";
+import { useLanguage } from "../../context/language/LanguageContext";
 import { useCart } from "../../hooks/useCart";
 import CartDrawer from "../CartDrawer/CartDrawer";
 
 export default function ProductDetail() {
     const { id } = useParams();
+    const { t } = useLanguage();
     const { getBookById } = useBooks();
     const { addToCart } = useCart();
 
@@ -14,15 +16,15 @@ export default function ProductDetail() {
     if (!book) {
         return (
             <section style={{ padding: "32px 24px" }}>
-                <h2>Libro no encontrado</h2>
-                <Link to="/libros">Volver al catálogo</Link>
+                <h2>{t.bookNotFound}</h2>
+                <Link to="/libros">{t.backToCatalog}</Link>
             </section>
         );
     }
 
     return (
         <section style={{ padding: "24px", maxWidth: "1200px", margin: "0 auto" }}>
-            <Link to="/libros">← Volver al catálogo</Link>
+            <Link to="/libros">← {t.backToCatalog}</Link>
 
             <div style={{ display: "flex", gap: "24px", marginTop: "20px", alignItems: "flex-start" }}>
                 <div

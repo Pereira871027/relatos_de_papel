@@ -1,13 +1,15 @@
 // src/components/Profile/Profile.jsx
 import { useAuth } from "../../hooks/useAuth";
+import { useLanguage } from "../../context/language/LanguageContext";
 
 export default function Profile() {
+    const { t } = useLanguage();
     const { user, orders } = useAuth();
     const lastFiveOrders = orders.slice(0, 5);
 
     return (
         <section style={{ padding: "32px 24px", maxWidth: "800px", margin: "0 auto" }}>
-            <h2>Perfil de usuario</h2>
+            <h2>{t.userProfile}</h2>
 
             <div
                 style={{

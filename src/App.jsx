@@ -5,6 +5,7 @@ import Home from "./components/Home/Home";
 import Login from "./components/Login/Login";
 import MainContent from "./components/MainContent/MainContent";
 import ProductDetail from "./components/ProductDetail/ProductDetail";
+import languageData from "./context/language/languageData";
 import PrivateRoute from "./components/PrivateRoute/PrivateRoute";
 import Checkout from "./components/Checkout/Checkout";
 import Profile from "./components/Profile/Profile";

@@ -1,9 +1,11 @@
 // src/components/CartDrawer/CartDrawer.jsx
 import { useNavigate } from "react-router-dom";
 import { useCart } from "../../hooks/useCart";
+import { useLanguage } from "../../context/language/LanguageContext";
 
 export default function CartDrawer() {
     const { cart, totalItems, totalPrice, isCartOpen, toggleCart, removeFromCart } = useCart();
+    const { t } = useLanguage();        
     const navigate = useNavigate();
 
     return (

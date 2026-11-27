@@ -1,10 +1,12 @@
 // src/components/Login/Login.jsx
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { useLanguage } from "../../context/language/LanguageContext";               
 import { useAuth } from "../../hooks/useAuth";
 import { mockUser } from "../../utils/mockBooks";
 
 export default function Login() {
+    const { t } = useLanguage();
     const [email, setEmail] = useState(mockUser.email);
     const [password, setPassword] = useState("123456");
     const [error, setError] = useState("");
