@@ -28,7 +28,7 @@ export default function MainContent() {
                         borderRadius: "6px", }}
                 />
                 <p style={{ fontSize: "0.85rem", color: "#666", marginTop: "6px" }}>
-                    Mostrando {filteredBooks.length} resultados (filtro activo por título).
+                    {t.resultsCount(filteredBooks.length)}
                 </p>
             </div>
 
