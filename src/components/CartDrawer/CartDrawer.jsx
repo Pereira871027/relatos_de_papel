@@ -22,16 +22,16 @@ export default function CartDrawer() {
             }}
         >
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                <h3 style={{ margin: 0 }}>Carrito ({totalItems})</h3>
+                <h3 style={{ margin: 0 }}>{t.cartTitle} ({totalItems})</h3>
                 <button type="button" onClick={toggleCart}>
-                    {isCartOpen ? "Ocultar" : "Mostrar"}
+                    {isCartOpen ? t.hide : t.show}
                 </button>
             </div>
 
             {isCartOpen && (
                 <div style={{ marginTop: "12px" }}>
                     {cart.length === 0 ? (
-                        <p style={{ color: "#666" }}>Tu carrito está vacío.</p>
+                        <p style={{ color: "#666" }}>{t.cartEmpty}</p>
                     ) : (
                         <>
                             <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
