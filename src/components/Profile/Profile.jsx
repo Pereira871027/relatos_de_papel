@@ -20,13 +20,13 @@ export default function Profile() {
                     backgroundColor: "#fff",
                 }}
             >
-                <p><strong>Nombre:</strong> {user?.name}</p>
-                <p><strong>Correo:</strong> {user?.email}</p>
-                <p><strong>Rol:</strong> {user?.role}</p>
-                <p><strong>Ubicación:</strong> {user?.city}</p>
+                <p><strong>{t.name}:</strong> {user?.name}</p>
+                <p><strong>{t.email}:</strong> {user?.email}</p>
+                <p><strong>{t.role}:</strong> {user?.role}</p>
+                <p><strong>{t.location}:</strong> {user?.city}</p>
             </div>
 
-            <h3>Últimos 5 pedidos realizados</h3>
+            <h3>{t.recentOrders}</h3>
             <ul style={{ listStyle: "none", padding: 0, display: "flex", flexDirection: "column", gap: "12px" }}>
                 {lastFiveOrders.map((order) => (
                     <li
