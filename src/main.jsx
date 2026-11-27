@@ -5,7 +5,7 @@ import { BrowserRouter } from "react-router-dom";
 import { AuthProvider } from "./context/auth/AuthContext";
 import { StoreProvider } from "./context/global/StoreContext";
 import App from "./App.jsx";
-import "./index.css";
+import "./style.css";
 
 createRoot(document.getElementById("root")).render(
     <StrictMode>
