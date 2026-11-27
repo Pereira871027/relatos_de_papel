@@ -78,8 +78,11 @@ const translations = {
         loginTitle: "Sign in",
         emailLabel: "Email address",
         passwordLabel: "Password",
-        loginSubmit: "Go to profile",
+        password: "Password",
+        simulatedAccess: "Simulated access for existing users of Paper Stories.",
+        loginSubmit: "Go to profile",   
         profileTitle: "User Profile",
+        
         recentOrders: "Last 5 orders placed",
         checkoutTitle: "Checkout",
         confirmPayment: "Confirm payment",
