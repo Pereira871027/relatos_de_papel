@@ -26,14 +26,14 @@ export default function Login() {
 
     return (
         <section style={{ padding: "40px 24px", maxWidth: "420px", margin: "0 auto" }}>
-            <h2>{t.login}</h2>
+            <h2>{t.loginTitle}</h2>
             <p style={{ fontSize: "0.9rem", color: "white" }}>
                 {t.simulatedAccess}
             </p>
 
             <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 <div>
-                    <label htmlFor="email">{t.email}</label>
+                    <label htmlFor="email">{t.emailLabel}</label>
                     <input
                         id="email"
                         type="email"

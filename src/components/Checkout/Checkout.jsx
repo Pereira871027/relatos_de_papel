@@ -2,10 +2,12 @@
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../../hooks/useAuth";
 import { useCart } from "../../hooks/useCart";
+import { useLanguage } from "../../context/language/LanguageContext";
 
 export default function Checkout() {
     const { cart, totalPrice, clearCart } = useCart();
     const { addOrder } = useAuth();
+    const { t } = useLanguage();
     const navigate = useNavigate();
 
     const handleConfirmPayment = () => {
@@ -14,7 +16,7 @@ export default function Checkout() {
         addOrder(cart);
 
         // 1. Alerta de pedido realizado
-        window.alert("¡Pago realizado con éxito! Tu pedido en Relatos de Papel ha sido registrado.");
+        window.alert(t.paymentSuccess);         
         // 2. Vaciar el carrito
         clearCart();
         // 3. Redirigir a la vista de página principal
@@ -23,11 +25,11 @@ export default function Checkout() {
 
     return (
         <section style={{ padding: "32px 24px", maxWidth: "700px", margin: "0 auto" }}>
-            <h2>Checkout</h2>
-            <p>Revisa el resumen de tus libros antes de confirmar el pago:</p>
+            <h2>{t.checkoutTitle}</h2>
+            <p>{t.checkoutDescription}</p>
 
             {cart.length === 0 ? (
-                <p>No tienes libros en el carrito para procesar el pago.</p>
+                <p>{t.checkoutEmpty}</p>
             ) : (
                 <>
                     <ul style={{ paddingLeft: "20px" }}>
@@ -39,7 +41,7 @@ export default function Checkout() {
                     </ul>
 
                     <p style={{ fontSize: "1.2rem" }}>
-                        <strong>Total a pagar: ${totalPrice.toFixed(2)}</strong>
+                        <strong>{t.checkoutTotal}: ${totalPrice.toFixed(2)}</strong>
                     </p>
 
                     <button
