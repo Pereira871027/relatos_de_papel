@@ -1,9 +1,11 @@
 // src/hooks/useBooks.js
 import { useEffect, useState } from "react";
 import { useStoreContext } from "../context/global/StoreContext";
+import { useLanguage } from "../context/language/LanguageContext";
 
 export function useBooks() {
     const { books, searchTerm, setSearchTerm } = useStoreContext();
+    const { t } = useLanguage();
     const [filteredBooks, setFilteredBooks] = useState(books);
 
     useEffect(() => {
