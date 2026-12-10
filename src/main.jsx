@@ -6,7 +6,7 @@ import { ThemeProvider, useTheme} from "./context/theme/ThemeContext.jsx";
 import { LanguageProvider } from "./context/language/LanguageContext.jsx";
 import { AuthProvider } from "./context/auth/AuthContext";
 import { StoreProvider } from "./context/global/StoreContext";
-import App from "./App.jsx";
+import App from "./App";
 import "./style.css";
 
 
