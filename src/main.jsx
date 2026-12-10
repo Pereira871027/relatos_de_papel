@@ -9,6 +9,7 @@ import { StoreProvider } from "./context/global/StoreContext";
 import App from "./App.jsx";
 import "./style.css";
 
+
 function RootShell() {
     const { colors } = useTheme();
 

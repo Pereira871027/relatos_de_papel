@@ -1,17 +1,20 @@
 // src/components/Footer/Footer.jsx
+
+import { useLanguage } from "../../context/language/LanguageContext"; 
 export default function Footer() {
+    const { t } = useLanguage();
     return (
         <footer
             style={{
                 marginTop: "48px",
                 padding: "20px 24px",
                 borderTop: "1px solid #ddd",
-                textAlign: "center",
+                textAlign: "center",            
                 fontSize: "0.9rem",
                 color: "#666",
             }}
         >
-            Relatos de Papel · Catálogo Front-end en React y React Router v6
+            {t.footerText}
         </footer>
     );
 }

@@ -1,7 +1,9 @@
 // src/hooks/useCart.js
 import { useStoreContext } from "../context/global/StoreContext";
+import { useLanguage } from "../context/language/LanguageContext";
 
 export function useCart() {
+    const { t } = useLanguage();
     const {
         cart,
         isCartOpen,

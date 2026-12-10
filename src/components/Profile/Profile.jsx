@@ -39,11 +39,11 @@ export default function Profile() {
                         }}
                     >
                         <div>
-                            <strong>Pedido {order.id}</strong> — Fecha: {order.date} — Total:{" "}
-                            <strong>${order.total.toFixed(2)}</strong> ({order.itemsCount} libro(s))
+                            <strong>{t.order} {order.id}</strong> — {t.date}: {order.date} — {t.total}:{" "}
+                            <strong>${order.total.toFixed(2)}</strong> ({order.itemsCount} {t.bookCount})
                         </div>
                         <div style={{ fontSize: "0.9rem", color: "#555", marginTop: "4px" }}>
-                            Títulos: {order.items.join(", ")}
+                            {t.titles}: {order.items.join(", ")}
                         </div>
                     </li>
                 ))}
