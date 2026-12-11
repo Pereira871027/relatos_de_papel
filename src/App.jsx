@@ -11,6 +11,10 @@ import Profile from "./components/Profile/Profile";
 import Footer from "./components/Footer/Footer";
 
 export default function App() {
+    const location = useLocation();
+
+    console.log("[Render] App -> ruta actual:", location.pathname);
+
     return (
         <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column" }}>
             <Menu />

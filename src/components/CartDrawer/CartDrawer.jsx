@@ -8,6 +8,8 @@ export default function CartDrawer() {
     const { t } = useLanguage();        
     const navigate = useNavigate();
 
+    console.log("[Render] CartDrawer -> items:", totalItems, "| abierto:", isOpen);
+
     return (
         <aside
             style={{

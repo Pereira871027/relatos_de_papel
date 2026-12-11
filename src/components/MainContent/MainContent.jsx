@@ -8,6 +8,8 @@ export default function MainContent() {
     const { filteredBooks, searchTerm, setSearchTerm } = useBooks();
     const { t } = useLanguage();
 
+    console.log("[Render] MainContent -> búsqueda:", `"${searchTerm}"`, "| resultados:", filteredBooks.length);
+
     return (
         <main style={{ padding: "24px", maxWidth: "1280px", margin: "0 auto" }}>
             <div style={{ marginBottom: "20px" }}>

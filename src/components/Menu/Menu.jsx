@@ -11,6 +11,17 @@ export default function Menu() {
     const { isDark, toggleTheme, colors } = useTheme();
     const navigate = useNavigate();
 
+    console.log(
+        "[Render] Menu -> idioma:",
+        lang,
+        "| tema:",
+        isDark ? "oscuro" : "claro",
+        "| carrito:",
+        totalItems,
+        "| auth:",
+        isAuthenticated
+    );
+
     const handleLogout = () => {
         logout();
         navigate("/");
